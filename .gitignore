@@ -1,0 +1,26 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.venv/
+venv/
+
+# ---- Cloned training repositories (each contains its own .git) ----
+dataset-preparation/repositories/
+
+# ---- Large generated data - NOT committed to git ----
+# These are packaged into a GitHub Release asset (see scripts/package_data.sh
+# and scripts/fetch_data.sh). Do not commit them here.
+dataset-preparation/outputs/
+dataset-preparation/reports/
+dataset-preparation/reports-unified/
+
+# ---- Packaged release asset (never commit) ----
+synth-data.tar.gz
+
+# ---- Local tooling / MCP artifacts ----
+.playwright-mcp/
+.task_context/
+
+# ---- Safety net for any nested .git dirs ----
+**/.git/
